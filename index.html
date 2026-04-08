@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mercedes Replica PRO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Inter', sans-serif;
+    background:#f5f5f5;
+    color:#111;
+}
+
+/* NAV */
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 40px;
+    background:#fff;
+    font-size:13px;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.logo{
+    width:22px;
+}
+
+/* HERO */
+.hero{
+    position:relative;
+    height:420px;
+    background:url("https://images.unsplash.com/photo-1619767886558-efdc259cde1a") center/cover;
+}
+
+.hero-text{
+    position:absolute;
+    left:60px;
+    top:140px;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:48px;
+    font-weight:400;
+    margin:0;
+}
+
+.hero p{
+    font-size:14px;
+    margin-top:10px;
+}
+
+/* PRODUCTS */
+.products{
+    padding:60px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.card{
+    background:#e9e9e9;
+    padding:22px;
+    border-radius:12px;
+}
+
+.card h3{
+    font-weight:500;
+    font-size:15px;
+}
+
+.card img{
+    width:100%;
+    margin:15px 0;
+}
+
+.colors{
+    display:flex;
+    gap:10px;
+}
+
+.dot{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+}
+
+/* TITLE */
+.big-title{
+    font-family:'Playfair Display', serif;
+    font-size:44px;
+    padding:60px;
+    line-height:1.2;
+}
+
+/* MAP */
+.map{
+    height:320px;
+    background:url("https://images.unsplash.com/photo-1524661135-423995f22d0b") center/cover;
+    position:relative;
+}
+
+.map-box{
+    position:absolute;
+    left:60px;
+    top:90px;
+    background:rgba(255,255,255,0.9);
+    padding:25px;
+    border-radius:10px;
+    width:260px;
+}
+
+/* FEATURES */
+.features{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:25px;
+    padding:60px;
+}
+
+.feature{
+    background:#e9e9e9;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.feature img{
+    width:100%;
+}
+
+.feature p{
+    padding:10px;
+    font-size:13px;
+}
+
+/* RED SECTION (ARREGLADA) */
+.red-section{
+    position:relative;
+    height:380px;
+    background:url("https://images.unsplash.com/photo-1617788138017-80ad40651399") center/cover no-repeat;
+    display:flex;
+    align-items:flex-end;
+    padding:60px;
+    color:white;
+}
+
+.red-section::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.35);
+}
+
+.red-text{
+    position:relative;
+    z-index:2;
+}
+
+.red-text h2{
+    font-family:'Playfair Display', serif;
+    font-size:32px;
+    margin:0;
+}
+
+.red-text p{
+    font-size:13px;
+    max-width:300px;
+    margin-top:10px;
+}
+
+/* MAYBACH */
+.maybach{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    padding:70px 60px;
+    gap:40px;
+    align-items:center;
+}
+
+.maybach h2{
+    font-family:'Playfair Display', serif;
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.maybach p{
+    font-size:13px;
+}
+
+.maybach img{
+    width:100%;
+}
+
+/* CTA */
+.cta{
+    background:#3a3a3a;
+    color:white;
+    padding:25px;
+    text-align:center;
+    font-size:13px;
+}
+
+/* FOOTER */
+.footer{
+    background:black;
+    color:white;
+    padding:60px;
+    font-size:12px;
+}
+
+.footer h3{
+    font-family:'Playfair Display', serif;
+    font-weight:400;
+}
+
+.footer-columns{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    margin-top:30px;
+    gap:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+    <div class="nav-left">
+        <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg">
+        <span>Vehicles</span>
+        <span>Purchase</span>
+        <span>Store</span>
+    </div>
+    <div>⚪ ⚪</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>New Mercedes CLS</h1>
+        <p>The power in your hands</p>
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+    <div class="card">
+        <h3>Electric</h3>
+        <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+        <div class="colors">
+            <div class="dot" style="background:white;border:1px solid black"></div>
+            <div class="dot" style="background:red"></div>
+            <div class="dot" style="background:blue"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Hybrid</h3>
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+        <div class="colors">
+            <div class="dot" style="background:black"></div>
+            <div class="dot" style="background:gold"></div>
+            <div class="dot" style="background:red"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Hybrid</h3>
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+    </div>
+
+    <div class="card">
+        <h3>Electric</h3>
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+    </div>
+
+</div>
+
+<!-- TITLE -->
+<div class="big-title">
+    Find your nearest Mercedes dealer you.
+</div>
+
+<!-- MAP -->
+<div class="map">
+    <div class="map-box">
+        Discover your local Mercedes partner store
+    </div>
+</div>
+
+<!-- FEATURES -->
+<div class="features">
+
+    <div class="feature">
+        <img src="https://images.unsplash.com/photo-1583267746897-2cf415887172">
+        <p>Comfort</p>
+    </div>
+
+    <div class="feature">
+        <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def">
+        <p>Technology</p>
+    </div>
+
+    <div class="feature">
+        <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d">
+        <p>Accessories</p>
+    </div>
+
+</div>
+
+<!-- RED -->
+<div class="red-section">
+    <div class="red-text">
+        <h2>Red as tentation</h2>
+        <p>Sleek design meets power and luxury. Experience driving like never before with the Mercedes CLS.</p>
+    </div>
+</div>
+
+<!-- MAYBACH -->
+<div class="maybach">
+    <div>
+        <h2>The Mercedes-Maybach wheel programme</h2>
+        <p>The exclusive Mercedes-Maybach wheel programme, with optional sizes and striking design details.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1610647752706-3bb12232b3ab">
+</div>
+
+<!-- CTA -->
+<div class="cta">
+    Notify me when the car of your dreams becomes available.
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <h3>Join the power.</h3>
+
+    <div class="footer-columns">
+        <div>
+            <p>Explorer</p>
+            <p>Vehicles</p>
+            <p>Configurator</p>
+        </div>
+        <div>
+            <p>About</p>
+            <p>Company</p>
+            <p>Jobs</p>
+        </div>
+        <div>
+            <p>Help</p>
+            <p>Support</p>
+            <p>Privacy</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
